@@ -1,0 +1,84 @@
+{
+    // Use o IntelliSense para saber mais sobre os atributos possíveis.
+    // Focalizar para exibir as descrições dos atributos existentes.
+    // Para obter mais informações, acesse: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "arranque.Main",
+            "projectName": "TP1_HeltonPina_20180103_Vivaldo_20220125_d582b27c"
+        },
+        {
+            "type": "java",
+            "name": "TesteCupao",
+            "request": "launch",
+            "mainClass": "Teste.TesteCupao",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "TesteInvertario",
+            "request": "launch",
+            "mainClass": "Teste.TesteInvertario",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "TesteVenda",
+            "request": "launch",
+            "mainClass": "Teste.TesteVenda",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "TesteProdutoInfo",
+            "request": "launch",
+            "mainClass": "Teste.TesteProdutoInfo",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "TesteProdutoVendido",
+            "request": "launch",
+            "mainClass": "Teste.TesteProdutoVendido",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "Teste_Cartao",
+            "request": "launch",
+            "mainClass": "Teste.Teste_Cartao",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "TesteCartao",
+            "request": "launch",
+            "mainClass": "Teste.TesteCartao",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "arranque.Main",
+            "projectName": "POO_TP1_HeltonPina_Vivaldo_5bb0e986"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "arranque.Main",
+            "projectName": "POO_TP1_HonESTa_e68a8b26"
+        }
+    ]
+}
